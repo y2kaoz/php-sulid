@@ -1,0 +1,21 @@
+{
+  "name": "y2kaoz/php-sulid",
+  "description": "Shorter Unique Lexicographically Sortable Identifier, is a 64bit identifier designed to be unique and sortable in lexicographical order valid up to 2527-06-23 06:20:44 UTC.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Y2KaoZ\\PhpSulid\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Y2KaoZ",
+      "email": "y2kaoz@gmail.com"
+    }
+  ],
+  "require-dev": {
+    "phpstan/phpstan": "^2.1",
+    "vimeo/psalm": "^6.14"
+  }
+}
